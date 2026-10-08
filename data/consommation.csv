@@ -1,0 +1,61 @@
+ID_Adr,N,Nom_Rue,Code_Postal,NB_KW_Jour
+1,12,Rue de Rivoli,75001,18.42
+2,25,Rue de Rivoli,75001,21.35
+3,48,Rue de Rivoli,75001,16.78
+4,63,Rue de Rivoli,75001,24.51
+5,81,Rue de Rivoli,75001,19.63
+6,104,Rue de Rivoli,75001,27.42
+7,119,Rue de Rivoli,75001,22.17
+8,137,Rue de Rivoli,75001,25.83
+9,151,Rue de Rivoli,75001,17.91
+10,168,Rue de Rivoli,75001,29.34
+11,182,Rue de Rivoli,75001,23.76
+12,197,Rue de Rivoli,75001,20.58
+13,8,Rue Saint-Honoré,75001,22.18
+14,19,Rue Saint-Honoré,75001,17.94
+15,34,Rue Saint-Honoré,75001,25.67
+16,52,Rue Saint-Honoré,75001,20.31
+17,71,Rue Saint-Honoré,75001,29.44
+18,95,Rue Saint-Honoré,75001,23.12
+19,111,Rue Saint-Honoré,75001,26.38
+20,128,Rue Saint-Honoré,75001,19.72
+21,145,Rue Saint-Honoré,75001,31.25
+22,161,Rue Saint-Honoré,75001,24.64
+23,177,Rue Saint-Honoré,75001,21.83
+24,193,Rue Saint-Honoré,75001,27.16
+25,7,Rue de Rennes,75006,19.87
+26,18,Rue de Rennes,75006,26.42
+27,31,Rue de Rennes,75006,21.76
+28,44,Rue de Rennes,75006,18.54
+29,59,Rue de Rennes,75006,30.15
+30,72,Rue de Rennes,75006,24.83
+31,86,Rue de Rennes,75006,22.41
+32,103,Rue de Rennes,75006,28.73
+33,117,Rue de Rennes,75006,20.64
+34,132,Rue de Rennes,75006,25.19
+35,148,Rue de Rennes,75006,32.47
+36,165,Rue de Rennes,75006,23.58
+37,10,Boulevard Haussmann,75009,31.22
+38,27,Boulevard Haussmann,75009,22.47
+39,43,Boulevard Haussmann,75009,28.65
+40,61,Boulevard Haussmann,75009,19.38
+41,78,Boulevard Haussmann,75009,34.12
+42,92,Boulevard Haussmann,75009,26.71
+43,107,Boulevard Haussmann,75009,29.83
+44,123,Boulevard Haussmann,75009,24.52
+45,139,Boulevard Haussmann,75009,36.41
+46,154,Boulevard Haussmann,75009,27.64
+47,171,Boulevard Haussmann,75009,30.27
+48,188,Boulevard Haussmann,75009,22.93
+49,5,Rue de la Roquette,75011,17.63
+50,16,Rue de la Roquette,75011,23.84
+51,29,Rue de la Roquette,75011,20.42
+52,41,Rue de la Roquette,75011,27.19
+53,56,Rue de la Roquette,75011,22.58
+54,74,Rue de la Roquette,75011,31.47
+55,89,Rue de la Roquette,75011,19.84
+56,106,Rue de la Roquette,75011,25.62
+57,121,Rue de la Roquette,75011,21.73
+58,137,Rue de la Roquette,75011,28.41
+59,153,Rue de la Roquette,75011,24.37
+60,169,Rue de la Roquette,75011,33.15

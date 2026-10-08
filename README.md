@@ -1,128 +1,94 @@
-# Airflow 3 Local Development Project
+# Airflow
 
-A lightweight, containerized local development environment for **Apache Airflow 3.3.2** powered by Docker Compose, PostgreSQL, and Redis.
+Local Apache Airflow environment (Docker Compose) used to orchestrate a Data project.
 
----
 
-## 🛠️ Project Architecture
+## Overview
 
-This setup uses the **CeleryExecutor** architecture, making it production-like and robust for scaling workers locally. The stack consists of:
+- Runs Airflow in a single container with `airflow standalone` (API server, scheduler, dag-processor, triggerer in one process group).
+- Your code is mounted from the host: `dags/`, `seeds/`, `data/`.
+- Login uses Airflow 3's Simple Auth Manager with a user `admin` whose password is stored in `auth/passwords.json`.
 
-* **`postgres`**: The metadata database for Airflow (PostgreSQL 16).
-* **`redis`**: The message broker used by Celery.
-* **`airflow-apiserver`**: The API server and web UI interface.
-* **`airflow-scheduler`**: Manages and triggers scheduled workflows.
-* **`airflow-worker`**: Executes the actual task workloads.
-* **`airflow-triggerer`**: Handles deferred/asynchronous tasks.
+## Architecture
 
----
+```
+ host                                   container (apache/airflow, "standalone")
+ ./dags   ──────────────────────────▶   /opt/airflow/dags      ─▶ dag-processor ─▶ metadata DB
+ ./seeds  ──────────────────────────▶   /opt/airflow/seeds                              │
+ ./data   ──────────────────────────▶   /opt/airflow/data      scheduler / triggerer ◀──┘
+ ./auth   ──────────────────────────▶   /opt/airflow/auth      api-server :8080 ◀── browser
+```
 
-## 🚀 Getting Started
+## Project structure
 
-### Prerequisites
+```
+airflow/
+├── README.md             # this file
+├── docker-compose.yml    # Airflow service, ports, env, volumes
+├── .env.example          # AIRFLOW_UID for the container user
+├── .gitignore            # keeps .env and auth/passwords.json out of git
+├── entry_point.sh        # prepare folders, start compose, wait for :8080
+├── auth/passwords.json   # admin password (created by you or by Airflow)
+├── dags/                 # Airflow DAGs                       TODO: VERIFY contents
+├── seeds/                # seed files (dbt seeds?)            TODO: VERIFY contents
+└── data/                 # data files                         TODO: VERIFY contents
+```
 
-* [Docker](https://www.docker.com/) & [Docker Compose](https://docs.docker.com/compose/) installed on your machine.
-* At least **4GB of RAM** allocated to Docker.
+## Prerequisites
 
-### 1. Project Initialization & Folders
+- Linux/macOS host with Docker Engine and the Docker Compose plugin (`docker compose version` must work).
+- Your user can run `docker` without sudo.
+- Free port 8080.
+- Git, curl.
 
-Ensure you have the required directory structure in your project root:
+## Installation (fresh machine)
 
 ```bash
-mkdir -p ./dags ./logs ./config ./plugins
-
+git clone <repository>        # TODO: VERIFY repository URL
+cd airflow
+cp .env.example .env
+sed -i "s/^AIRFLOW_UID=.*/AIRFLOW_UID=$(id -u)/" .env   # container user must match your host uid
+mkdir -p auth dags seeds data
+chmod -R a+rwX auth                                       # Airflow opens passwords.json in append mode
 ```
 
-### 2. Configure Environment Variables
-
-Create a `.env` file in the root directory to handle user permissions correctly:
-
-* **Linux / macOS:**
-```bash
-echo "AIRFLOW_UID=$(id -u)" > .env
-
-```
-
-
-* **Windows (PowerShell):**
-```powershell
-echo "AIRFLOW_UID=50000" > .env
-
-```
-
-
-
-### 3. Initialize the Database
-
-Run the initialization container to set up the database schemas:
+### Custom admin password (optional, before first start)
 
 ```bash
-docker compose up airflow-init
-
+echo '{"admin": "ChooseYourPassword"}' > auth/passwords.json
+chmod a+rw auth/passwords.json
 ```
 
-### 4. Start the Environment
+If you skip this, Airflow generates a random password and writes it to `auth/passwords.json`.
 
-Launch all services in the background:
+## Environment variables
+
+| Variable | Where | Meaning |
+|---|---|---|
+| `AIRFLOW_UID` | `.env` | Host uid used for `user:` in compose. Get it with `id -u`. |
+| `AIRFLOW__CORE__LOAD_EXAMPLES=False` | compose | Do not load example DAGs |
+| `AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS=admin:admin` | compose | Username `admin` with role `admin` |
+| `AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_PASSWORDS_FILE` | compose | `/opt/airflow/auth/passwords.json` |
+
+No secrets are stored in this repo.
+
+## Running
 
 ```bash
-docker compose up -d
-
+chmod +x entry_point.sh
+./entry_point.sh
 ```
 
-### 5. Create an Admin User
+Or manually: `docker compose up -d`. Open <http://localhost:8080>, user `admin`, password from `cat auth/passwords.json`.
 
-If you haven't already, create your administrator account via the command line:
+First start can take 1-2 minutes (DB migrations).
+
+## Verification
 
 ```bash
-docker compose exec airflow-apiserver airflow users create \
-    --username admin \
-    --firstname Admin \
-    --lastname User \
-    --role Admin \
-    --email admin@example.com \
-    --password admin
-
+docker compose ps            # STATUS: Up
+curl -sI http://localhost:8080/ | head -1   # an HTTP status line (200/3xx)
+cat auth/passwords.json      # admin password
 ```
 
----
-
-## 🌐 Accessing the Airflow UI
-
-1. Open your browser and go to: **`http://localhost:8080`**
-2. Log in using your credentials:
-* **Username:** `admin`
-* **Password:** `admin`
-
-
-
----
-
-## 📁 Adding Custom DAGs
-
-Drop your Python pipeline definition files into the **`./dags/`** folder. Airflow will automatically detect and list them on the web interface.
-
-### Example DAG (`./dags/sample_dag.py`)
-
-```python
-from airflow import DAG
-from airflow.operators.bash import BashOperator
-from datetime import datetime, timedelta
-
-with DAG(
-    dag_id='sample_welcome_dag',
-    description='A simple test pipeline',
-    schedule=timedelta(days=1),
-    start_date=datetime(2026, 1, 1),
-    catchup=False,
-) as dag:
-    
-    hello_task = BashOperator(
-        task_id='say_hello',
-        bash_command='echo "Hello from Airflow 3!"',
-    )
-
-```
-
-
-
+Then log in at <http://localhost:8080> and check your DAGs appear (`TODO: VERIFY` names). Tests: `TODO: VERIFY` (none shown in the conversation).
