@@ -2,7 +2,6 @@
 
 Local Apache Airflow environment (Docker Compose) used to orchestrate a Data project.
 
-
 ## Overview
 
 - Runs Airflow in a single container with `airflow standalone` (API server, scheduler, dag-processor, triggerer in one process group).
@@ -31,7 +30,8 @@ airflow/
 ├── auth/passwords.json   # admin password (created by you or by Airflow)
 ├── dags/                 # Airflow DAGs                       TODO: VERIFY contents
 ├── seeds/                # seed files (dbt seeds?)            TODO: VERIFY contents
-└── data/                 # data files                         TODO: VERIFY contents
+├── data/                 # input/output data       TODO: VERIFY contents
+├── scripts/              # scripts such as: Synthetic data generator..etc
 ```
 
 ## Prerequisites
@@ -61,14 +61,34 @@ chmod a+rw auth/passwords.json
 
 If you skip this, Airflow generates a random password and writes it to `auth/passwords.json`.
 
+## Python environment and data
+
+Create the virtual environment and install the dependencies from the lock file:
+
+```bash
+uv sync
+```
+
+Generate the synthetic datasets (with deliberate quality anomalies):
+
+```bash
+uv run scripts/generate_data.py --out data/raw --seed 42
+```
+
+This writes the S1 to S4 CSV files and `_anomalies_log.json`, the ground truth
+of injected anomalies, into `data/raw/`. The same seed always gives the same
+files. The generated raw data is committed to the repository, so you only need
+to regenerate it if you change the script.
+
 ## Environment variables
 
-| Variable | Where | Meaning |
-|---|---|---|
-| `AIRFLOW_UID` | `.env` | Host uid used for `user:` in compose. Get it with `id -u`. |
-| `AIRFLOW__CORE__LOAD_EXAMPLES=False` | compose | Do not load example DAGs |
-| `AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS=admin:admin` | compose | Username `admin` with role `admin` |
-| `AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_PASSWORDS_FILE` | compose | `/opt/airflow/auth/passwords.json` |
+| Variable                                               | Where   | Meaning                                                                                                                   |
+| ------------------------------------------------------ | ------- | ------------------------------------------------------------------------------------------------------------------------- |
+| `AIRFLOW_UID`                                          | `.env`  | Host uid used for `user:` in compose. Get it with `id -u`.                                                                |
+| `HOME`                                                 | compose | Keeps Airflow's image-local Python installation available when `AIRFLOW_UID` is a host user that exists in the container. |
+| `AIRFLOW__CORE__LOAD_EXAMPLES=False`                   | compose | Do not load example DAGs                                                                                                  |
+| `AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS=admin:admin` | compose | Username `admin` with role `admin`                                                                                        |
+| `AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_PASSWORDS_FILE`    | compose | `/opt/airflow/auth/passwords.json`                                                                                        |
 
 No secrets are stored in this repo.
 
