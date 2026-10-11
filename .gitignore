@@ -1,5 +1,10 @@
-.env
 auth/passwords.json
 __pycache__/
 *.pyc
 logs/
+.env
+.venv/
+data/output/*
+data/rejected/*
+!data/output/.gitkeep
+!data/rejected/.gitkeep
