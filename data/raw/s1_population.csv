@@ -1,0 +1,849 @@
+ID_Personne;Nom;Prénom;Adresse;CSP
+P00632;Thomas;Antoine;40 boulevard de Ménilmontant 75020;7
+P00457;Dubois;Paul;46 r. Mouffetard - 75005 PARIS;3
+P00616;MOREL;Nicolas;11, RUE MOUFFETARD 75005 Paris;6
+P00419;Thomas;Yanis;51 avenue de Clichy, 75017 Paris;6
+P00066;André;Thomas;47 r. Mouffetard, Paris;4
+P00306;morel;Fatima;34 bd de Ménilmontant - 75020 Paris;5
+P00070;David;Sophie;49 boulevard voltaire, 75011 Paris;4
+P00534;Lefebvre;Fatima;30 rue de Rivoli, 75001 PARIS;4
+P00817;ANDRE;mehdi;rue Mouffetard 30, 75005 PARIS;7
+P00473;Roux;Hugo;rue de Rivoli 11, 75001 PARIS;5
+P00134;Petit;Chloé;35 r. Oberkampf, 75011 Paris;6
+P00275;Bernard;Camille;68, boulevard de Menilmontant 75020 PARIS;3
+P00273;MICHEL;Emma;21 avenue des hCamps-Élysées, 75008 Paris;4
+P00090;Garcia;Léa;79 avenue du Maine, 75014 PARIS;6
+P00240;Fournier;Julie;55 r. de Vaugirard - 75015 paris;4
+P00610;Richard;Inès;53, rue Marcadet 75018 paris;5
+P00569;Roux;Hugo;  rue  des  Martyrs  77, 75009 Paris;4
+P00283;Garcia;Chloé;79 avenue d'Italie 75013;7
+P00656;Bernard;Pierre;38 RUE DE RIVOLI 75001;2
+P00365;Richard;Sarah;32 rue Marcadet - 75018 PARIS;4
+P00338;Vincent;Anaïs;45 boulevard Saint-Germain, 75006 Paris;5
+P00621;Richard;Mehdi;28, bouleevard de Ménilmontant 75020 Paris;6
+P00189;david;Karim;17, rue de Charenton 75012 paris;4
+P00195;Garcia;Camille;66 rue desVaugirard, 75015 PARIS;3
+P00265;Fournier;Paul;rue Mouffetard 48, 75005 paris;5
+P00666;Michel;Pierre;69 rue du Faubourg Saint-Antione 75012;2
+P00699;Thomas;Julie;RUE SAINT-DOMINIQUE 29, 75007 paris;4
+P00289;Fournier;Inès;13 RUE MARCADET, 75018 Paris;5
+P00678;Dubois;Nicolas;64 avenue de Clichy - 75017 Paris;7
+P00197;Richard;;74 bis rue de Rivoli, 75001 paris;7
+P00086;thomas;Camille;29 aenue du Maine 75014;
+P00241;Thomas;Sophie;25 rue Marcadet, 75018 paris;5
+P00062;vincent;Mehdi;ruue du Faubourg Saint-Antoine 34, 75012 PARIS;3
+P00598;Leroy;Paul;46 BOULEVARD SAINT-GERMAIN, 75006 Paris;4
+P00808;FOURNIER;camille;32 r. Saint-Dominique, 75007 Paris;
+P00427;Mercier;Emma;13 rue Mouffetard, PARIS;6
+P00154;Robert;Pierre;72 rue Oberkampf, Paris;6
+P00029;Dubois;Yanis;14 AVENUE D'ITALIE, 75013 Paris;5
+P00442;Morel;Pierre;78 boulevard d Belleville 75020;7
+P00217;Durand;Nicolas;34 rue du Faubourg Saint-Antoine, 75012 paris;5
+P00251;Simon;Mehdi;55 rue de Vaugirard, 75015 PARIS;5
+P00814;PETIT;lucas;9, avenue du Maine 75014 Paris;3
+P00729;petit;Camille;boulevard de Menilmontant 22, 75020 Paris;1
+P00815;MARTIN;lucas;58, RUE SAINT-DOMINIQUE 75007 paris;2
+P00394;Martin;Hugo;8 bis avenue du Maine - 75014 PARIS;3
+P00299;fournier;Mehdi;15 r. Lecourbe, Paris;4
+P00296;Thomas;Paul;71 avenue du Maine - 75014 Paris;5
+P00335;;Paul;70 boulevard de Ménilmnotant 75020;5
+P00705;André;Louis;avenue d'Italie 68, 75013 Paris;4
+P00032;Michel;Mehdi;9 r. de Belleville - 75019 Paris;4
+P00578;RICHARD;Emma;rue de Charenton 43, 75012 Paris;4
+P00802;MOREAU;paul;RUE DE BELLEVILLE 63, 75019 Paris;4
+P00626;RICHARD;Léa;15 bis rue des Martyrs 75009;3
+P00210;Bertrand;Nicolas;68B avenue d'Italie, 75013 Paris;7
+P00005;Bernard;Lucas;79 r. Marcadet, 75018 Paris;2
+P00055;David;Chloé;rue de Vaugirard 21bis, 75015 Paris;5
+P00434;Bertrand;Sophie;rue de la  Paix 29, 75002 Paris;6
+P00555;Bertrand;;60, boulevard Voltaire 75011 Paris;7
+P00213;David;Anaïs;66 rue de Vaugirard, 75015 PARIS;3
+P00188;Vincent;;76 avenue des rhamps-Élysées - 75008 PARIS;4
+P00109;Thomas;Jean;79 rue Marcadet, 75018 PARIS;2
+P00352;Simon;Claire;71,   avenue  du  Maine  75014 Paris;5
+P00590;Leroy;Pierre;41, rue Oberkaampf 75011 PARIS;5
+P00741;André;Emma;48 r. Mouffetard, 75005 Paris;3
+P00812;MERCIER;claire;8, avenue du Maine 75014 Paris;4
+P00681;Leroy;Nicolas;77 avenue du maine, 75014 Paris;5
+P00696;mercier;Sophie;47 reu Mouffetard, 75005 Paris;99
+P00164;MARTIN;Antoine;66 r. de Charenton, 75012 PARIS;4
+P00784;Durand;Nicolas;47 rue des Mrtyrs, 75009 PARIS;6
+P00406;Bertrand;Paul;9 rue Oberkampf, 75011 Paris;3
+P00558;SIMON;Hugo;35, rue Oberkampf 75011 PARIS;5
+P00401;Girard;Léa;28ter boulevard de Ménilmotant, 75020 Paris;3
+P00695;Simon;Sophie;rue ee Rivoli 38, 75001 paris;2
+P00484;Lefebvre;Thomas;77   rue  de  Rivoli  - 75001 Paris;7
+P00454;laurent;Hugo;40 rue des Martyrs - 75009 Paris;6
+P00003;Fournier;Camille;42, rue des Martyrs 75009 Paris;5
+P00690;Michel;Yanis;avenue de Clichy 41, 75017 paris;4
+P00334;Garcia;Chloé;58 bis r. de la Paix, 75002 Paris;3
+P00730;Michel;Sarah;30 rue de la Paix, 75002 Paris;5
+P00461;Leroy;Julie;48ter rue Saint-Dominique 75007;3
+P00101;Richard;Julie;72B rue du Faubourg Saint-Antoine, 75012 Paris;6
+P00011;Robert;Chloé;29 AVENUE DU MAINE - 75014 PARIS;5
+P00463;Roux;Marie;36 avenue des Champs-Élysées, 75008 Paris;4
+P00494;garcia;Louis;38 rue Lecourbe, 75015 PARIS;2
+P00045;Roux;Chloé;60 boulevard de Belleville 75020;7
+P00644;David;Paul;12 avenue des Champs-Élysées, 75008 paris;1
+P00026;Lefebvre;Léa;31 rue de Charenton - 75012 Paris;7
+P00535;Leroy;Yanis;71 av. du Maine 75014;5
+P00034;André;Sophie;rue mouffetard 11, 75005 paris;5
+P00470;Moreau;Karim;65bis rue de la Paix - 75002 PARIS;3
+P00748;Robert;Sarah;59 avenue de Clcihy - 75017 PARIS;4
+P00271;Richard;Karim;61 rue de Belleivlle, 75019 Paris;5
+P00504;Durand;Mehdi;10, boulevard de Belleville 75020 PARIS;2
+P00693;Simon;Julie;72 rue du Faubourg Saint-Antoine, 75012 PARIS;6
+P00158;David;Fatima;64 rue de Vaugirard 75015;3
+P00359;Bernard;Emma;74B, rue de Rivoli 75001 paris;4
+P00453;MARTIN;Sarah;8 avenue du Maine - 75014 Paris;3
+P00722;Thomas;Chloé;65 r. Lecourbe 75015;5
+P00293;Garcia;Fatima;7 rue de Vaugirard - 75015 paris;2
+P00590;Leroy;Pierre;41, rue Oberkaampf 75011 PARIS;5
+P00567;Laurent;Karim;10 rue de Charenton 75012;5
+P00549;Mercier;Julie;46 boulevard Saintt-Germain - 75006 Paris;7
+P00245;Thomas;Camille;25, rue Marcadet 75018 Paris;6
+P00110;Martin;Pierre;32 rue Saint-Dominique, Paris;3
+P00755;Morel;Sarah;38, rue de Rivoli 75001 Paris;4
+P00423;Robert;Camille;aveune d'Italie 65, 75013 Paris;3
+P00297;Simon;Fatima;boulevard de Ménilmontant 68, 75020 Paris;5
+P00397;André;Mehdi;46   boulevard  Saint-Germain  - 75006 Paris;4
+P00088;Bertrand;Sarah;5 rue de Charenton, 75012 PARIS;
+P00543;Michel;Lucas;77 avenue du Maine - 75014 PARIS;4
+P00701;Durand;Camille;29 rue du Faubourg Saint-Antoine, 75012 Paris;4
+P00588;David;Anaïs;72 rue de la Paix, 75002 PARIS;3
+P00456;Martin;Thomas;48ter   avenue  d'Italie , PARIS;8
+P00604;Leroy;Nicolas;14 avenue d'Italie, 75013 Paris;5
+P00657;André;Thomas;79 av. d'Italie, 75013 Paris;5
+P00676;Laurent;Thomas;;4
+P00700;Bernard;Anaïs;boulevard Voltaire 35, 75011 PARIS;7
+P00172;Thomas;Claire;51, avenue de Clichy 75017 Paris;7
+P00084;Simon;Paul;68, BOULEVARD VOLTAIRE 75011 Paris;1
+P00739;vincent;Louis;30 rue de la Paix, 75002 Paris;2
+P00024;Girard;Fatima;70, r. de Charenton 75012 paris;5
+P00448;Leroy;Inès;79 avenue d'Italie, Paris;7
+P00023;Simon;Chloé;58 rue de la Paix, 75002 Paris;3
+P00285;André;Antoine;rue de Vaugirard 50, 75015 paris;6
+P00238;Leroy;Marie;32ter, rue Saint-Dominqiue 75007 PARIS;5
+P00518;laurent;Sarah;52 rue du Faubourg Saint-Antoine, PARIS;4
+P00675;Girard;Sarah;49 bis, boulevard de Belleville 75020 Paris;6
+P00199;Martin;Thomas;47, rue du Faubourg Sain-Antoine 75012 Paris;5
+P00770;Moreau;;47, rue des Martyrs 75009 Paris;3
+P00042;Lefebvre;Karim;21 rue Lecourbe, 75015 Paris;3
+P00628;simon;Antoine;71, avenue du Maine 75014 Paris; 3 
+P00237;Bernard;Léa;8 rue Oberkampf - 75011 Paris;5
+P00019;Robert;Sophie;14, avenue des Champs-Élysées 75008 Paris;4
+P00702;Martin;Claire;;7
+P00347;Richard;Julie;40 boulevard de Ménilmmontant, 75020 PARIS;3
+P00176;David;Paul;77 rue de Rivoli - 75001 paris;5
+P00002;Michel;Hugo;56 rue Marcadet, 75018 paris;6
+P00631;Lefebvre;Emma;60, boulevard Voltaire 75011 Paris;5
+P00446;André;Marie;79 avenue du Maine, 75014 Paris;4
+P00105;bertrand;Lucas;rue des martyrs 63, 75009 Paris;5
+P00438;André;Mehdi;rue Mouffetard 30, 75005 PARIS;7
+P00060;leroy;Lucas;rue Marcadet 13, 75018 Paris;4
+P00571;Roux;Sophie;73 avenu de Clichy, 75017 PARIS;1
+P00747;Bertrand;Sophie;68 boulevard de Ménilmontant, 75020 PARIS;4
+P00648;Lefebvre;Paul;3 rue des Martyrs, 75009 paris;4
+P00556;Roux;Nicolas;65, avenue d'Italie 75013 PARIS;3
+P00584;Lefebvre;Pierre;9, rue Saint-Domunique 75007 PARIS;5
+P00608;Fournier;Hugo;59 bis, ruedLecourbe 75015 PARIS;3
+P00277;Simon;Léa;79 rue Marcadet, 75018 paris;7
+P00561;Durand;Sophie;9 av. du Maine, 75014 PARIS;99
+P00790;petit;Sophie;19 avenue de Clichy, 75017 PARIS;6
+P00259;Simon;Fatima;9 rue de Vaugirard, Paris;7
+P00757;Michel;Marie;43 rue de Charenton 75012;99
+P00575;MOREL;Emma;21 rueM ouffetard, PARIS;2
+P00230;Moreau;Yanis;29 rue oberkampf - 75011 paris;6
+P00664;Fournier;Sarah;49, boulevard Voltaire 75011 Paris;3
+P00679;Morel;Julie;r. Lecourbe 56, 75015 paris;5
+P00091;Simon;Lucas;46, bouleard Saint-Germain 75006 Paris;3
+P00652;Moreau;Claire;14 avenpe d'Italie, paris;4
+P00243;LAURENT;Louis;boulevard saint-germain 49, 75006 Paris;2
+P00362;;Pierre;47 r. des Martyrs 75009;3
+P00449;Laurent;Inès;boulevard voltaire 33, 75011 PARIS;8
+P00333;Richard;Hugo;65ter avenue d'Italie, 75013 Paris;4
+P00405;Mercier;Lucas;1, avenue des champs-élysées 75008 Paris;3
+P00760;BERNARD;Pierre;34 r. Lecourbe 75015;99
+P00429;Robert;Chloé;76, avenue du Maine 75014 PARIS;4
+P00577;Morel;Claire;16 boluevard Saint-Germain, 75006 PARIS;1
+P00044;Bertrand;Antoine;22 boulevurd de Ménilmontant, Paris;5
+P00738;Richard;Karim;av. du Maine 76 bis, 75014 Paris;2
+P00112;Bernard;Pierre;21, reu Lecourbe 75015 Paris;4
+P00737;André;Camille;26 bd de Ménilmontant - 75020 paris;7
+P00754;Garcia;Pierre;15, boulevard Voltaire 75011 Paris;4
+P00600;Leroy;Sarah;52   boulevard  de  Ménilmontant  - 75020 Paris;2
+P00284;Dubois;Lucas;rue de la Paix 26, 75002 paris;99
+P00118;Simon;Emma;14, avenue des Champs-Élysées 75008 Paris;4
+P00312;bertrand;;;5
+P00221;Moreau;Léa;28 boulevard de Ménilmontant - 75020 PARIS;4
+P00349;Morel;Louis;34, rueLecourbe 75015 paris;4
+P00120;Morel;Paul;9 avenue u Maine, 75014 PARIS;3
+P00248;laurent;Lucas;73 rue de belleville, 75019 Paris;3
+P00697;thomas;Antoine;69 boulevard Voltaire - 75011 paris;7
+P00246;Mercier;Antoine;66, rue de Vauugirard 75015 Paris;5
+P00552;Richard;Pierre;49, r. Mouffetard 75005 PARIS;4
+P00772;Girard;Pierre;70 rue de la Paix - 75002 Paris;
+P00090;Garcia;Léa;79 avenue du Maine, 75014 PARIS;6
+P00361;Robert;Mehdi;20 rue de VVaugirard, 75015 PARIS;3
+P00059;Garcia;Fatima;34 boulevard de Ménilmontant, 75020 paris;3
+P00155;Laurent;Sarah;51 bis avenue de Clichy 75017;4
+P00572;Simon;Marie;31 rue de Belleville 75019;
+P00081;Richard;Claire;rue de Charenton 70, 75012 Paris;3
+P00803;ANDRE;hugo;3 RUE SAINT-DOMINIQUE - 75007 paris;6
+P00122;vincent;Yanis;13 rue Moufnetard, 75005 Paris;6
+P00576;;Mehdi;35 boulevard Voltaire, Paris;3
+P00601;LEFEBVRE;Karim;77 rue df Rivoli 75001;5
+P00324;Garcia;Claire;47 rue de Rivoli, Paris;3
+P00033;moreau;Paul;rue de la Paix 65, 75002 paris;
+P00224;Richard;Hugo;rue Saint-Dominique 3, 75007 PARIS;3
+P00664;Fournier;Sarah;49, boulevard Voltaire 75011 Paris;3
+P00452;André;Karim;70 boulevard de ménilmontant, paris;4
+P00583;Lefebvre;Léa;63 rue de Charenton, PARIS;4
+P00516;Martin;;49 boulevard Saint-Germain, 75006 paris;3
+P00609;André;Fatima;7, rue de Vaugirard 75015 Paris;5
+P00252;Simon;Pierre;17, RUE DE BELLEVILLE 75019 PARIS;5
+P00348;Garcia;Inès;43 rue de Charenton, 75012 paris;8
+P00280;André;Emma;63 rue de Charenton, 75012 PARIS;
+P00139;laurent;Karim;34 av. de Clichy, 75017 Paris;4
+P00377;Laurent;Anaïs;69 rue du Faubourg Saint-Antoine, 75012 paris;5
+P00793;;Lucas;53 rue marcadet, paris;8
+P00603;Simon;Paul;73 avenue de clichy, 75017 PARIS;2
+P00673;DURAND;Fatima;28 rue de Charenton, Paris;2
+P00373;Robert;Emma;76 AVENUE DES CHAMPS-ÉLYSÉES - 75008 paris;5
+P00671;Moreau;Pierre;30 rue Oberkampf 75011;5
+P00253;Lefebvre;Yanis;77 avenue du Maine - 75014 Paris;5
+P00560;Thomas;Nicolas;13 boulevar dSaint-Germain, 75006 paris;8
+P00094;Martin;Paul;29 avenue du Maine, Paris;2
+P00596;Garcia;Lucas;30   rue  Mouffetard , paris;4
+P00751;Simon;Emma;34 boulevard Saint-Germain, Paris;6
+P00749;Richard;Emma;34 rue Lecourbe - 75015 PARIS;4
+P00192;Richard;Paul;26 bd de Ménilmontant, 75020 PARIS;7
+P00492;Simon;Sarah;rue Mouffetard 46bis, 75005 PARIS;6
+P00686;Richard;Karim;72 rue de la Paix, 75002 paris;5
+P00717;Petit;Sophie;28 boulevard dt Ménilmontant, 75020 Paris;4
+P00536;Leroy;Louis;1 rue des Martyrs, Paris;6
+P00736;Bernard;Karim;70 rue de Charenton, 75012 Paris;5
+P00643;Simon;Karim;10 avenue du Maine, 75014 PARIS;
+P00218;Vincent;Sarah;20, rue de Vaugirard 75015 PARIS;3
+P00317;THOMAS;Marie;32, boulevard de Belleville 75020 paris;2
+P00475;Richard;Mehdi;63 rue de Charenton - 75012 Paris;4
+P00614;Robert;Léa;2ter bd Voltaire, 75011 Paris;6
+P00551;durand;Anaïs;74, rue Marcadet 75018 paris;5
+P00326;Richard;Louis;22B boulevard de Ménilmontant, 75020 Paris;4
+P00143;Mercier;Inès;59, avenue de Cilchy 75017 paris;6
+P00107;Leroy;Sophie;40, rue des Martyrs 75009 Paris;2
+P00509;Leroy;Anaïs;71 rue de Rivoli, 75001 Paris;4
+P00399;;Paul;29 rue de la Paix - 75002 PARIS;5
+P00417;Morel;Lucas;26 r. de la Paix, 75002 Paris;5
+P00305;Vincent;Anaïs;44, avenue des Champs-lysées 75008 Paris;4
+P00595;Dubois;Yanis;71 boulevard de Ménlmontant, 75020 Paris;2
+P00580;Laurent;Pierre;1 avfnue du Maine, 75014 paris;5
+P00380;RICHARD;Claire;20 avenue d'Italie, 75013 paris;4
+P00076;Fournier;Lucas;79, boulevard Saint-Germain 75006 Paris;5
+P00004;Fournier;Chloé;35, boulevard Voltaire 75011 paris;4
+P00038;Dubois;Fatima;rue de Belleville 72, 75019 Paris;2
+P00444;Dubois;Inès;26 rue de la Paix 75002;5
+P00623;Michel;Mehdi;18, r. du Faubourg Saint-Antoine 75012 Paris;7
+P00263;Michel;Lucas;72 rue de belleville, 75019 PARIS;5
+P00704;Mercier;Sarah;56 rue Lecouurbe, 75015 paris;3
+P00388;David;Pierre;72 rue Oberkampf, paris;3
+P00292;thomas;Karim;32 rueMarcadet, Paris;4
+P00721;Leroy;Louis;30 rue de Rivoli - 75001 Paris;3
+P00057;Dubois;Emma;32 rue du Faubourg Saint-Antoine, 75012 Paris;3
+P00354;vincent;Claire;63   rue  de  Charenton  75012;2
+P00515;Petit;Nicolas;59 rue Lecourbe, 75015 PARIS;8
+P00750;Roux;Sarah;11 rue deBelleville, 75019 Paris;4
+P00588;David;Anaïs;72 rue de la Paix, 75002 PARIS;3
+P00344;Moreau;Chloé;16 bd Saint-Germain 75006;7
+P00625;Garcia;Camille;28, boulevard de Ménilmontant 75020 Paris;7
+P00080;Leroy;Léa;70 rue de Charenotn, Paris;7
+P00126;Laurent;Hugo;34, avenue di Clichy 75017 PARIS;4
+P00439;bertrand;Lucas;15 rud de Vaugirard - 75015 Paris;3
+P00227;Laurent;Fatima;1 rue Lecourbe - 75015 paris;5
+P00714;MOREAU;Camille;12, rue de vaugirard 75015 PARIS;7
+P00479;Thomas;Pierre;51 avenue deClichy, Paris;4
+P00348;Garcia;Inès;43 rue de Charenton, 75012 paris;8
+P00151;Bernard;Louis;34   boulevard  de  Ménilmontant  - 75020 Paris;3
+P00382;Bertrand;Emma;15 RUE DES MARTYRS - 75009 paris;4
+P00198;Fournier;Lucas;41 avense de Clichy, 75017 Paris;6
+P00514;Mercier;Chloé;34, boulevard Saint-Germain 75006 paris;3
+P00279;Fournier;Antoine;avenue du Maine 10, 75014 Paris;4
+P00731;Richard;Yanis;5, RUE DE CHARENTON 75012 PARIS;6
+P00443;Vincent;Mehdi;71 rue de Rivoli, Paris;3
+P00075;Girard;Louis;49 boulevard Voltaire 75011;6
+P00436;GARCIA;Sophie;8 rue Oberkampf, 75011 paris;3
+P00302;;Léa;16, rue Saint-Dominfque 75007 Paris;3
+P00368;Roux;Anaïs;rue Lecourbe 23, 75015 paris;2
+P00684;Richard;Hugo;79 avenue depClichy - 75017 paris;5
+P00102;Moreau;Paul;18 avenue de Clichy, 75017 PARIS;6
+P00039;Lefebvre;Pierre;15, boulevard Voltaire 75011 Paris;5
+P00548;Bertrand;Emma;28, BOULEVARD DE MÉNILMONTANT 75020 Paris;4
+P00092;Bertrand;Claire;10 avenue du Maine 75014;5
+P00765;Simon;Léa;31 rue des Martyrs, 75009 paris;6
+P00810;FOURNIER;emma;ruee de Vaugirard 50, 75015 PARIS;5
+P00260;Lefebvre;Anaïs;70 rue de la Paix, 75002 Paris;3
+P00159;Bertrand;Mehdi;79 avenue du maine, 75014 paris;5
+P00639;petit;Lucas;66 rue de Vaugirard, 75015 Paris;4
+P00573;Mercier;Anaïs;rue de la paix 26, 75002 Paris;5
+P00009;Petit;Lucas;9, avenue du Maine 75014 Paris;3
+P00607;Garcia;Lucas;28 r. de Charenton, 75012 PARIS;5
+P00525;Durand;Julie;55 r. de Vaugirard, Paris;4
+P00497;laurent;Antoine;31 rue des Martyrs, 75009 Paris;3
+P00707;Bertrand;Anaïs;21 r. Mouffetard, 75005 Paris;
+P00800;MOREAU;Paul;RUE DE BELLEVILLE 63, 75019 Paris;4
+P00173;;Sarah;77 avenue du Maine, Paris;4
+P00489;Garcia;Hugo;9 avenuf du Maine, 75014 Paris;7
+P00391;Girard;;10, avenue du Miane 75014 paris;5
+P00136;Girard;Jean;27, boulevard de Belleville 75020 Paris;3
+P00806;MERCIER;marie;36 rue de Charnton, 75012 PARIS;5
+P00523;SIMON;Hugo;avenue du Maine 9, 75014 PARIS;6
+P00786;Simon;Yanis;42, rue Oberkampf 75011 Paris;2
+P00732;Martin;Léa;1 avenue du Maine - 75014 PARIS;7
+P00161;roux;Yanis;69 rue du Faubourg Saint-Antoine, 75012 PARIS;4
+P00531;Thomas;Lucas;41 av. de Clichy 75017;4
+P00734;Bernard;Louis;70B avenue d'Ittalie - 75013 Paris;6
+P00393;Richard;Louis;56 rue Marcmdet 75018;4
+P00813;ROBERT;claire;1B RUE DES MARTYRS 75009;7
+P00537;Lefebvre;Louis;rue de Belleville 69, 75019 PARIS;1
+P00117;Bernard;Jean;75 rue du aFubourg Saint-Antoine, 75012 paris;3
+P00276;Richard;Sarah;59 avenue de Clichy, 75017 PARIS;4
+P00402;Leroy;Sophie;52, rue d Faubourg Saint-Antoine 75012 PARIS;4
+P00824;;paul;70 boulevard de Ménilmnotant 75020;5
+P00508;Mercier;Léa;36, rue de Charenton 75012 Paris;4
+P00634;SIMON;Lucas;77, avenue du Maine 75014 PARIS;6
+P00089;Thomas;Antoine;avenue d'Italie 39, 75013 Paris;4
+P00710;André;Hugo;3 RUE SAINT-DOMINIQUE - 75007 paris;6
+P00688;Roux;Louis;78ter boulevard de Belleville - 75020 Paris;3
+P00165;Leroy;Claire;avenue d'Italie 48, 75013 Paris;3
+P00281;Martin;Yanis;26   boulevard  de  Ménilmontant , 75020 PARIS;3
+P00625;Garcia;Camille;28, boulevard de Ménilmontant 75020 Paris;7
+P00635;Durand;Pierre;RUE DE BELLEVILLE 17, 75019 Paris;4
+P00507;Dubois;Antoine;;3
+P00622;Simon;Lucas;77 rue de Rivoli 75001;3
+P00745;morel;Léa;63 rue de Belleville, 75019 Paris;
+P00703;Mercier;Karim;54 rue de la Paix, Paris;5
+P00025;Durand;Emma;13 rue Mgrcadet, 75018 paris;6
+P00156;Mercier;Pierre;3 rue Saint-Dominique 75007;4
+P00404;Durand;Camille;44 rue Saint-Dominique, 75007 Paris;2
+P00491;Bertrand;Marie;12 avenue des Champs--Élysées, 75008 PARIS;5
+P00181;André;Antoine;17 rue de Charnton, 75012 Paris;2
+P00711;Bernard;Inès;72 rue Oberkampf, 75011 Paris;6
+P00184;Morel;Lucas;boulevard de Belleville 21, 75020 paris;4
+P00562;Durand;Antoine;45 boulevard Saitt-Germain - 75006 PARIS;4
+P00234;Mercier;Sophie;9 rue de Vuagirard, 75015 Paris;5
+P00720;Bertrand;Anaïs;22, boulevard de Belelville 75020 Paris;6
+P00809;MARTIN;pierre;12 rue  de Vaugirard - 75015 PARIS;5
+P00782;Simon;Julie;3 RUE DES MARTYRS - 75009 Paris;4
+P00506;Michel;Pierre;70, RUE DE CHARENTON 75012 Paris;6
+P00526;Vincent;Anaïs;79 boulevard Saint-Germain, 75006 Paris;1
+P00339;Lefebvre;Louis;15 rue de Vaugirard, 75015 Paris;99
+P00013;Vincent;Marie;bouleavrd de Ménilmontant 22, 75020 paris;
+P00766;Dubois;Thomas;50bis rue de Vaugirard - 75015 paris;6
+P00291;Fournier;Léa;59 r. Mouffetard - 75005 Paris;4
+P00111;Mercier;Hugo;71 rue de Rivoli, 75001 Paris;5
+P00014;morel;Emma;25 rue Marcadet, 75018 paris;5
+P00343;Petit;Karim;79 avenun du Maine, Paris;2
+P00413;Bertrand;Chloé;8bis RUE OBERKAMPF, Paris;4
+P00460;Mercier;Julie;32 rue du Faubourg Saint-Antoine, 75012 Paris;8
+P00205;thomas;Thomas;25 ru ede Rivoli - 75001 PARIS;5
+P00020;Robert;Claire;1B RUE DES MARTYRS 75009;7
+P00424;Laurent;Sarah;22, boulevard de Belleville 75020 paris;3
+P00294;Simon;Inès;55, boulevard de Menilmontant 75020 Paris;5
+P00540;ANDRÉ;Antoine;21, avenue des Champs--Élysées 75008 Paris;5
+P00226;Garcia;Inès;29 rue de la Paix, Paris;7
+P00735;Mercier;Yanis;65,   avenue  d'Italie  75013 Paris;6
+P00178;Morel;Claire;77 rue de Bellville, 75019 PARIS;7
+P00441;Garcia;Sarah;52, rue du Faubourg aSint-Antoine 75012 Paris;4
+P00202;;Thomas;25 rue Marcadet, 75018 Paris;1
+P00412;Moreau;Karim;32, r. Saint-Dominique 75007 Paris;4
+P00310;Lefebvre;Sarah;;6
+P00472;Laurent;Sarah;16, boulevard Saint-Germain 75006 paris;3
+P00298;Petit;Thomas;30 rue de la Piax, 75002 Paris;5
+P00185;Vincent;Claire;4 rue de la Paix, 75002 Paris;4
+P00123;Roux;Pierre;59, boulevard Saint-Germain 75006 Paris;4
+P00466;Moreau;Paul;21, avenue des Champs-Élysées 75008 paris;7
+P00542;Leroy;Sarah;41, rue Oberkampf 75011 Paris;4
+P00295;André;Paul;31 rue de Belleville, 75019 PARIS;4
+P00781;Morel;Lucas;74 rue Marcaset, 75018 paris;5
+P00522;Richard;Karim;38 RUE DE RIVOLI, Paris;7
+P00386;Richard;Nicolas;65 rue lecourbe, PARIS;3
+P00056;Leroy;Marie;49 boulevard de Belleville 75020;7
+P00420;Durand;Louis;64, avenue de Clichy 75017 Paris;
+P00022;MERCIER;Marie;36 rue de Charnton, 75012 PARIS;5
+P00440;Martin;Sophie;55 avenue des  Champs-Élysées 75008;5
+P00398;Petit;Claire;48, rue Moouffetard 75005 Paris;3
+P00266;David;Fatima;74, rue de rivoli 75001 Paris;3
+P00378;Vincent;Pierre;71 boulevard Voltaire, 75011 paris;7
+P00599;Bernard;Léa;5 rue Oberakmpf, Paris;7
+P00694;Roux;Mehdi;56, r. Lecourbe 75015 paris;2
+P00477;Laurent;Nicolas;59 rue Lecuorbe 75015;5
+P00288;Martin;Paul;55 RUE DU FAUBOURG SAINT-ANTOINE - 75012 paris;6
+P00650;moreau;Jean;52, boulevard de Menilmontant 75020 Paris;5
+P00804;;nicolas;15 rue de Vaugirard, 75015 Paris;3
+P00811;PETIT;lucas;66 rue de Vaugirard, 75015 Paris;4
+P00137;Moreau;Jean;rue du Faubourg Saint-Antoine 29, 75012 Paris;4
+P00597;;Yanis;50 rue de Vaugirard - 75015 PARIS;8
+P00075;Girard;Louis;49 boulevard Voltaire 75011;6
+P00602;Petit;Hugo;28, rue de Charenton 75012 Paris;4
+P00566;Moreau;Anaïs;48 rue Mouffetard, 75005 paris;5
+P00415;Girard;;52 boulevard d eMénilmontant, 75020 paris;
+P00773;André;Thomas;46 ruenMouffetard, 75005 Paris;4
+P00503;Richard;Karim;1 av. du Maine 75014;5
+P00249;David;Louis;rue de Belleille 9, 75019 PARIS;6
+P00366;Bertrand;Thomas;;6
+P00052;Girard;;76ter, av. des Champs-Élysées 75008 Paris;1
+P00007;Fournier;Emma;ruee de Vaugirard 50, 75015 PARIS;5
+P00043;Durand;Emma;rue de Charenton 28, 75012 paris;7
+P00183;Fournier;Pierre;14 avenue des Champs-Élysées, 75008 paris;4
+P00649;Moreau;Sophie;70 boulevard de Ménilmontant - 75020 paris;7
+P00342;Leroy;Marie;77 rue Marcadet, 75018 Paris;2
+P00495;Laurent;;rue Lecourbe 56ter, 75015 PARIS;
+P00169;Petit;Claire;32 r. du Faubourg Saint-Antoine - 75012 PARIS;6
+P00261;Roux;Nicolas;70B avenue d'Italie 75013;3
+P00328;Michel;Julie;13 RUE MARCADET, 75018 Paris;7
+P00646;Thomas;Nicolas;rue Lecourbe 34, 75015 Paris;5
+P00471;Richard;Thomas;36 rue Mouffetard, 75005 PARIS;2
+P00376;Bertrand;Marie;44, rue Saint-Dominique 75007 PARIS;4
+P00371;Thomas;Julie;7   rue  de  Vaugirard  - 75015 Paris;6
+P00725;Richard;Mehdi;55 boulevard de Ménilmontant, PARIS;6
+P00615;Bernard;Paul;44 rue Lecourbe, 75015 Paris;4
+P00054;Moreau;Sarah;49 boulevard Saint-Germain - 75006 PARIS;6
+P00467;Michel;Léa;4 rue de la paix, 75002 Paris;3
+P00689;thomas;Mehdi;66 RUE DE VAUGIRARD, 75015 Paris;2
+P00767;Michel;Jean;77, rue de Rivoli 75001 Paris;6
+P00222;Michel;Yanis;65 rue Lecourbe, 75015 paris;5
+P00360;leroy;Sarah;68 boulevard de Ménilmmontant 75020;5
+P00254;Michel;Léa;44 rue Lecourbe, 75015 Paris;4
+P00341;Roux;Sophie;77 r. de Belleville, PARIS;5
+P00565;Dubois;Sophie;55 boulevard de Ménilmontant, 75020 Paris;3
+P00706;Durand;Lucas;11 r. de Belleville, 75019 Paris;5
+P00459;David;Léa;69 rue du faubourg saint-antoine - 75012 Paris; 5 
+P00636;Girard;Thomas;70ter rue de Chareton, 75012 Paris;5
+P00574;Robert;Karim;56 rue Lecourbe - 75015 Paris;3
+P00046;Dubois;Thomas;59ter ru eLecourbe - 75015 Paris;6
+P00462;Bernard;Marie;14 avenue des Champs-Éldsées - 75008 Paris;4
+P00268;LEFEBVRE;Claire;8 rue oberkampf 75011;7
+P00502;MOREL;Emma;73 avenue de Clichy, 75017 Paris;6
+P00150;Thomas;Léa;63   rue  de  Charenton , 75012 PARIS;6
+P00389;Richard;Thomas;79 r. Marcadet, 75018 Paris;7
+P00250;Michel;Sophie;;7
+P00606;Martin;Inès;30   rue  Mouffetard , Paris;6
+P00355;Roux;Karim;46 boulevard Saint-Germain, 75006 PARIS;6
+P00752;Laurent;Antoine;  rue  de  Charenton  17 bis, 75012 paris;
+P00743;Laurent;Yanis;36 rue de la eaix, 75002 Paris;6
+P00478;David;Antoine;23, RUE LECOURBE 75015 paris;
+P00219;David;Emma;6, rueade Rivoli 75001 paris;4
+P00786;Simon;Yanis;42, rue Oberkampf 75011 Paris;2
+P00321;mercier;Thomas;69 boulevard Saint-Germain, 75006 Paris;3
+P00058;Bertrand;Anaïs;32 r. Marcadet - 75018 Paris;8
+P00465;Vincent;Lucas;69 boulevard Saint-Germain, 75006 PARIS;5
+P00672;Morel;Jean;8, r. des Martyrs 75009 paris;2
+P00771;michel;Chloé;9, rue Saint-Dominique 75007 Paris;
+P00021;André;Paul;59, avenue de Clichy 75017 Paris;4
+P00761;Mercier;Yanis;52 rue du Faubourg Saint-Anttoine, 75012 paris;6
+P00175;Bernard;Chloé;;4
+P00764;Durand;Pierre;67 rue Saint-Dominique, 75007 paris;5
+P00821;BERNARD;lea;5 rue Oberakmpf, Paris;7
+P00654;Garcia;Léa;25 rue de rivoli - 75001 paris;4
+P00079;Roux;Léa;49 rue Mouffeuard - 75005 paris;5
+P00568;Bernard;Paul;70 rue de la Paix, paris;2
+P00313;Petit;Marie;boulevard saint-germain 6, 75006 paris;2
+P00716;Martin;Jean;boulevard Saint-Germain 13, 75006 Paris;6
+P00701;Durand;Camille;29 rue du Faubourg Saint-Antoine, 75012 Paris;4
+P00658;;Claire;77 rue de Rivoli, Paris;5
+P00512;Bertrand;Inès;42 rue desM artyrs, 75009 paris;5
+P00153;Laurent;Louis;69 boulevard saint-germain 75006;4
+P00645;Moreau;Anaïs;avenue deC lichy 64, 75017 Paris;4
+P00339;Lefebvre;Louis;15 rue de Vaugirard, 75015 Paris;99
+P00119;Durand;Sarah;72 rue du Faubourg Saint-Antoine - 75012 paris;5
+P00242;;Léa;26ter avenue d'Italie - 75013 paris;3
+P00307;Leroy;Nicolas;13B boulevard Saint-Germain, 75006 paris;1
+P00322;Simon;Marie;21 avenue d'italie, Paris;4
+P00396;Dubois;Karim;21bis rue de Vauigrard, PARIS;3
+P00053;Thomas;Sophie;79 avenue de Clichy - 75017 PARIS;5
+P00269;Mercier;Marie;59 rue lecourbe, 75015 Paris;5
+P00726;Simon;Sophie;65 rue de la Paix - 75002 Paris;2
+P00267;Dubois;Camille;71 boulevard Voltaire, 75011 PARIS;7
+P00513;Leroy;;boulevard Saint-Germain 46, 75006 PARIS;3
+P00327;Dubois;Jean;57 rue Saint-Dominique, 75007 Paris;1
+P00006;Bertrand;Léa;79 AVENUE DU MAINE, 75014 PARIS;4
+P00284;Dubois;Lucas;rue de la Paix 26, 75002 paris;99
+P00756;Thomas;Camille;59 rue lecourbe 75015;8
+P00485;André;Claire;58 rueS aint-Dominique - 75007 Paris;5
+P00477;Laurent;Nicolas;59 rue Lecuorbe 75015;5
+P00073;Garcia;Paul;21 rue Mouffetard, 75005 PARIS;
+P00666;Michel;Pierre;69 rue du Faubourg Saint-Antione 75012;2
+P00106;Petit;Lucas;41 rue Oberrkampf, 75011 Paris;6
+P00078;David;Camille;77, RUE DE BELLEVILLE 75019 Paris;99
+P00345;Michel;Paul;64 bis avenue de Clichy 75017;4
+P00300;André;Hugo;16 buolevard Saint-Germain - 75006 paris;4
+P00379;Leroy;Jean;34, r. Lecourbe 75015 Paris;5
+P00541;Robert;Claire;72 rue Oberkampf 75011;5
+P00064;Moreau;Antoine;75 RUE DU FAUBOURG SAINT-ANTOINE - 75012 PARIS;5
+P00820;LEFEBVRE;julie;78 boulevard de Bellevville 75020;3
+P00794;Lefebvre;Antoine;66 rue de Charenton, 75012 Paris;5
+P00511;Martin;Sophie;5 rue Oberkampf - 75011 PARIS;6
+P00142;Simon;Anaïs;15 boulevard voltaire, PARIS;6
+P00486;Michel;Hugo;44 RUE SAINT-DOMINIQUE, 75007 paris;3
+P00822;PETIT;hugo;30 re de Rivoli 75001;99
+P00037;VINCENT;Marie;45, boulevard SaintGermain 75006 Paris;5
+P00785;Mercier;Thomas;59 rue Mouffetard - 75005 Paris;6
+P00428;Durand;Fatima;25 rue de Rivoli, Paris;4
+P00787;mercier;Karim;68 boulevard de ménilmontant 75020;6
+P00100;Bernard;Inès;42 rue Oberkampf, PARIS;6
+P00581;Fournier;Emma;59, RUE MOUFFETARD 75005 paris;4
+P00499;Simon;Camille;57 r. Saint-Dominique, PARIS;5
+P00744;Leroy;Marie;35 rue Oberkampf, 75011 Paris;7
+P00627;Roux;Pierre;rue de Charenton 66, 75012 PARIS;4
+P00082;Bertrand;Sarah;40 rue des Martyrs, 75009 paris;6
+P00403;Bertrand;Antoine;44 rue Lecourbe - 75015 paris;4
+P00647;Petit;Hugo;9ter, rue de Rivoli 75001 Paris;5
+P00780;Morel;Julie;8 avenue du Maine 75014;2
+P00778;SIMON;Emma;rue du Faubourg Saint-Antoine 75ter, 75012 paris;5
+P00487;Richard;Claire;10, boulevard de Belleville 75020 Paris;5
+P00582;Simon;Lucas;10 rue de Charenon, PARIS;4
+P00638;robert;Karim;13 r. Mouffetard - 75005 Paris;7
+P00498;Thomas;Louis;29 bis, rue Saint-Dominique 75007 Paris;5
+P00392;PETIT;Camille;rue Oberkampf 5, 75011 paris;7
+P00083;DURAND;Sarah;9 rue Saint-Dominique, 75007 paris;4
+P00422;Robert;Emma;1 avenue du Maine 75014;6
+P00247;bertrand;Lucas;59 RUE LECOURBE, Paris;8
+P00074;Petit;Karim;17 rue de Belleville, 75019 paris;3
+P00072;Bertrand;Camille;69 bd Saint-Germain, PARIS;5
+P00421;André;Chloé;14 avenue d'Italie - 75013 Paris;2
+P00061;Michel;Karim;56 rue Lecourbe, 75015 PARIS;5
+P00069;Martin;Sophie;  boulevard  Voltaire  60, 75011 Paris;4
+P00797;DURAND;Antoine;30 rue de Rivooli - 75001 Paris;5
+P00320;Garcia;Emma;32 rue Saint-Dominique, Paris;5
+P00258;Girard;Nicolas;9 rue Oberkampf, 75011 Paris;5
+P00077;;Claire;36 rue Mouffetard, 75005 paris;2
+P00661;Lefebvre;Hugo;76, avenue du Maine 75014 paris;5
+P00746;Fournier;Karim;avenue de Clichy 34, 75017 Paris;5
+P00140;David;Pierre;77 rue de Belleville, 75019 Paris;4
+P00330;Girard;Fatima;48 r. Saint-Dominique, 75007 PARIS;5
+P00480;André;Anaïs;r. Marcadet 25, 75018 PARIS;5
+P00659;Lefebvre;Marie;34 boulevard Saint-Germain, 75006 Paris;7
+P00432;Roux;Claire;73, avenue de lCichy 75017 PARIS;6
+P00740;Morel;Léa;boulevard de Menilmontant 22 bis, 75020 PARIS;5
+P00304;David;Yanis;61 rue Marcdet - 75018 PARIS;6
+P00411;Laurent;Claire;21, rue Lecouurbe 75015 Paris;3
+P00795;Bernard;Sarah;12, avenue des Champs-Élysées 75008 Paris;4
+P00286;Petit;Pierre;19 avenue de Clichy, 75017 Paris;
+P00208;Dubois;Nicolas;26 bis boulevard de Ménilmontant - 75020 PARIS;6
+P00442;Morel;Pierre;78 boulevard d Belleville 75020;7
+P00545;Bertrand;Anaïs;21 boulevard de Belleville, PARIS;7
+P00715;morel;Louis;32B rus Marcadet, 75018 PARIS;3
+P00170;Roux;Fatima;59 rue mouffetard, 75005 paris;5
+P00718;Lefebvre;Jean;rue de Belleville 77, 75019 PARIS;8
+P00163;Simon;Léa;40 boulevard de Menilmontant - 75020 Paris;6
+P00619;DUBOIS;Pierre;16 boulevard saint-germain, 75006 PARIS;5
+P00171;Petit;Nicolas;69 bis boulevardVoltaire, 75011 Paris;6
+P00667;Morel;Paul;57, rue Saiint-Dominique 75007 PARIS;5
+P00372;Garcia;Sophie;16, rue Saint-Dooinique 75007 PARIS;3
+P00049;Mercier;Lucas;10 boulevard de Belleville - 75020 PARIS;1
+P00680;BERTRAND;Julie;5   rue  de  Charenton , 75012 PARIS;4
+P00544;Laurent;Antoine;47 rue des Martyrs, 75009 Paris;6
+P00708;Morel;Léa;15 bd Voltaire - 75011 PARIS;5
+P00539;dubois;Sophie;17 rue de Belleville - 75019 Paris;5
+P00363;DURAND;Lucas;25 rue de Rivooli, 75001 Paris;7
+P00770;Moreau;;47, rue des Martyrs 75009 Paris;3
+P00018;Mercier;Léa;40 rue des Martyrs, 75009 paris;6
+P00228;;Fatima;30 rue de la paix, 75002 Paris;7
+P00146;Martin;Karim;47 rue Moufffetard, 75005 Paris;4
+P00200;Dubois;;26, boulevard de Menilmontant 75020 Paris;5
+P00524;Durand;Paul;rue des Martyrs 47, 75009 paris;6
+P00408;Simon;Anaïs;44 rue Saint-Dominique - 75007 Paris;8
+P00612;Girard;Emma;8 rue des Martyrs - 75009 Paris;7
+P00517;Lefebvre;Claire;76 avenue du Maine, 75014 Paris;5
+P00640;Bertrand;Claire;28 rue dde Charenton, 75012 paris;5
+P00447;David;Mehdi;11 rue de Rivoli - 75001 PARIS;6
+P00464;Fournier;Claire;44, rue Saint-Dominique 75007 Paris;3
+P00315;Michel;Louis;51 avenue de clichy, paris;7
+P00356;Martin;Jean;avenue des  Champs-Élysées 1, 75008 PARIS;3
+P00570;Moreau;Louis;77 rue des martyrs, 75009 PARIS;4
+P00303;Vincent;Fatima;10, RUE DE CHARENTON 75012 Paris;6
+P00564;Girard;Inès;30 rue Obeerkampf, 75011 Paris;6
+P00776;Lefebvre;Anaïs;rue de Charenton 10, 75012 paris;6
+P00114;Richard;Sophie;73, avenue de Clichy 75017 PARIS;3
+P00823;MERCIER;karim;68 boulevard de ménilmontant 75020;6
+P00233;Richard;;61ter   rue  Marcadet , 75018 Paris;7
+P00097;André;Lucas;18 av. de Clichy, 75017 Paris;6
+P00130;dubois;Hugo;48 rue Saint-Dominique, 75007 Paris;5
+P00557;Lefebvre;Chloé;64 rue de Vaugiarrd, 75015 PARIS;6
+P00691;PETIT;Hugo;30 re de Rivoli 75001;99
+P00437;Leroy;Paul;21, rue Lecourbe 75015 Paris;5
+P00662;Bernard;Léa;63 rue de Belleville, 75019 Paris;7
+P00065;Simon;Hugo;70 r. de Charenton - 75012 PARIS;4
+P00783;Mercier;Thomas;64 rue de vaugirard, 75015 PARIS;99
+P00709;Thomas;Julie;26, avenue d'italie 75013 paris;3
+P00351;Vincent;Mehdi;21 rue Lecourbe - 75015 PARIS;3
+P00651;Dubois;Louis;3 ruee Saint-Dominique 75007;4
+P00774;Fournier;Antoine;55, BOULEVARD DE MÉNILMONTANT 75020 Paris;7
+P00563;BERNARD;Jean;18 r. du Faubourg Saint-Antoine 75012;2
+P00500;Durand;Jean;28 boulevard de Métilmontant, 75020 Paris;5
+P00350;Mercier;Fatima;63 r. de Belleville, 75019 Paris;7
+P00801;ROBERT;claire;72 rue Oberkampf 75011;5
+P00191;Robert;;8 rue des Mertyrs, 75009 paris;5
+P00587;GIRARD;Paul;54 r. de la Paix, 75002 Paris;2
+P00346;Durand;Fatima;56 rue lecourbe, 75015 paris;4
+P00527;Thomas;Hugo;7 rue de Vaugirrad - 75015 PARIS;1
+P00287;PETIT;Anaïs;28 rue dee Charenton 75012;2
+P00121;André;Pierre;67 rue  Saint-Dominique, 75007 PARIS;4
+P00665;Dubois;Marie;71   boulevard  de  Ménilmontant  - 75020 Paris;2
+P00559;Bernard;;rue de Rivoli 38, 75001 PARIS;6
+P00270;André;Mehdi;19 avenuf de Clichy - 75017 Paris;7
+P00465;Vincent;Lucas;69 boulevard Saint-Germain, 75006 PARIS;5
+P00220;Laurent;Inès;5 rue oberkampf, 75011 paris;5
+P00463;Roux;Marie;36 avenue des Champs-Élysées, 75008 Paris;4
+P00416;André;Sarah;68 boulevard Voltaire, paris;7
+P00624;Petit;Anaïs;49 boulevard Voltaire - 75011 PARIS;5
+P00193;bertrand;Léa;21 boulevar de Belleville, 75020 PARIS;4
+P00353;Roux;Pierre;15B, rue de Vaugirard 75015 Paris;3
+P00496;Mercier;Camille;avenue des Champs-Élysées 28, 75008 PARIS;2
+P00493;Richard;Emma;;3
+P00586;Durand;Thomas;25 rue de Rivoli 75001;6
+P00012;DUBOIS;Nicolas;43, rue de Charenton 75012 paris;3
+P00655;Vincent;Mehdi;15 boulevard Voltaire, PARIS;4
+P00407;Simon;Lucas;41, av. de Clichy 75017 Paris;2
+P00166;garcia;Karim;52 rue du Faubourg Saint-Antoine, Paris;5
+P00244;Petit;Mehdi;42, rue des Martyrs 75009 PARIS;5
+P00035;Roux;Sarah;1, r. Lecourbe 75015 Paris;6
+P00642;André;Claire;48 avenue d'Italie, 75013 paris;
+P00015;Mercier;Léa;2 BOULEVARD VOLTAIRE, 75011 paris;8
+P00187;Petit;Anaïs;31 rue de belleville, 75019 Paris;5
+P00203;Thomas;Lucas;21 r. de Vaugirard, 75015 paris;4
+P00050;Leroy;Fatima;49, boulevard de Belleville 75020 paris;7
+P00395;Leroy;Camille;25 ruemMarcadet 75018;5
+P00687;RICHARD;Nicolas;32B boulevard de belleville, Paris;6
+P00594;André;Sarah;77, BOULEVARD VOLTAIRE 75011 PARIS;2
+P00149;Simon;Fatima;59 avenue dee Clichy - 75017 PARIS;4
+P00384;Durand;Lucas;26, boulevard de Mnilmontant 75020 PARIS;6
+P00433;Bertrand;Inès;27, bouevard de Belleville 75020 PARIS;4
+P00187;Petit;Anaïs;31 rue de belleville, 75019 Paris;5
+P00135;Richard;Thomas;av. de Clichy 18, 75017 Paris;7
+P00274;Roux;Jean;30, rue de la Paix 75002 Paris;5
+P00592;Durand;;59 boulevard Saint-Germain 75006;3
+P00530;martin;Inès;59 rue Moufffetard - 75005 PARIS;4
+P00533;Thomas;Léa;79 avepue du Maine, 75014 Paris;8
+P00788;Bertrand;Emma;68 boulevard de Ménilmontant, 75020 Paris;7
+P00474;Durand;Marie;boulevard de Ménilmontant 71, 75020 paris;5
+P00337;Dubois;Inès;49, boulevard voltaire 75011 PARIS;6
+P00309;Vincent;Anaïs;9 rue de Vaugirard - 75015 PARIS;6
+P00190;martin;Mehdi;25 rue dde Rivoli - 75001 Paris;5
+P00257;Lefebvre;Paul;79 avenue d'Italie - 75013 Paris;7
+P00232;Simon;Chloé;63 rue de Charenton, 75012 PARIS;4
+P00256;Garcia;Fatima;6 rue d Rivoli 75001;2
+P00108;Bertrand;Marie;34 rue du Faubourg Saint-Antoine, Paris;5
+P00630;Morel;Jean;68, boulevard Voltaire 75011 paris;2
+P00290;roux;Karim;41 avenue de Clichy, 75017 paris;
+P00698;Mercier;Paul;rue Lecolrbe 21, 75015 PARIS;7
+P00098;martin;Antoine;13 rue Mouffetard 75005;6
+P00085;Leroy;Antoine;64 rue de Vaugirgrd 75015;6
+P00231;Martin;Lucas;58, RUE SAINT-DOMINIQUE 75007 paris;2
+P00147;David;Hugo;46, boulevard Saint-Germain 75006 Paris;1
+P00133;André;Sarah;70 rue de la Paix, 75002 Paris;2
+P00528;Fournier;Antoine;29 avenue du maine - 75014 Paris;4
+P00225;Morel;Hugo;53   rue  Marcadet  - 75018 Paris;4
+P00129;Richard;Camille;79   avenue  du  Maine , Paris;8
+P00201;lefebvre;Léa;44ter RUE LECOURBE, 75015 Paris;5
+P00585;Roux;Fatima;72 rue Oberkampf 75011;7
+P00505;Leroy;Fatima;8 rue Oberkampf, PARIS;2
+P00763;Leroy;Jean;71 avenue du Maine, 75014 paris;
+P00099;RICHARD;Nicolas;1 rue des Martyrs - 75009 paris;6
+P00629;Moreau;Jean;49 rue Mouffetard, 75005 Paris;5
+P00375;André;Camille;21 RUE DE VAUGIRARD - 75015 paris;5
+P00683;Michel;Anaïs;52 rue du Fabuourg Saint-Antoine, 75012 Paris;7
+P00331;THOMAS;Anaïs;rue Oberkampf 30, 75011 Paris;2
+P00728;Leroy;Paul;12 avenue des Champs-Elysees, 75008 PARIS;3
+P00264;Michel;Chloé;rue Mouffetard 21, 75005 paris;4
+P00481;Lefebvre;Julie;68, boulevard Volaire 75011 PARIS;3
+P00669;PETIT;Thomas;29 av. du Maine - 75014 Paris;5
+P00319;Thomas;Paul;76 AVENUE DES CHAMPS-ÉLYSÉES 75008;5
+P00001;Bertrand;Hugo;35 boulevard de Belleville, 75020 paris;8
+P00653;Dubois;Emma;35 boulevard de Belleville, 75020 paris;5
+P00618;Leroy;Sarah;21 boulevard de Belleville, 75020 Paris;2
+P00138;;Lucas;79, avenue du Maine 75014 Paris;5
+P00480;André;Anaïs;r. Marcadet 25, 75018 PARIS;5
+P00550;David;Fatima;4,   rue  de  la  Paix  75002 PARIS;5
+P00769;Simon;Léa;33 boulevard Voltaire, paris;5
+P00476;David;Nicolas;rue de Charenton 10, 75012 Paris;5
+P00488;Vincent;Fatima;9 rue de rivoli, 75001 paris;5
+P00116;Roux;Emma;9 rue de Belleville, 75019 Paris;99
+P00068;Thomas;Julie;AVENUE DU MAINE 8, 75014 Paris;5
+P00724;Vincent;Yanis;31 rue de Chareenton - 75012 paris;3
+P00095;Dubois;Yanis;48, r. Saint-Dominique 75007 Paris;5
+P00229;Lefebvre;Julie;78 boulevard de Bellevville 75020;3
+P00358;Bertrand;Anaïs;48 r. Saint-Dominique 75007;5
+P00016;Durand;Camille;35ter RUE OBERKAMPF 75011;6
+P00753;Lefebvre;Yanis;21, avenue d'Italie 75013 paris;3
+P00713;LEFEBVRE;Pierre;26, boulevard de Menilmontant 75020 Paris;6
+P00174;Vincent;Inès;rue Marcdaet 56, 75018 paris;6
+P00538;GIRARD;Sophie;rue de belleville 61, 75019 PARIS;3
+P00613;Martin;Léa;71, rue de Rivoli 75001 Paris;6
+P00387;Dubois;Chloé;31 RUE DE CHARENTON, 75012 paris;7
+P00553;;Emma;16 boulevard Saint-Germain 75006;5
+P00048;Laurent;Mehdi;41, avenue de Clichy 75017 paris;7
+P00418;;Louis;65 rue Lecourbe, 75015 PARIS;4
+P00148;DURAND;Louis;15 rue des Martyrs - 75009 PARIS;7
+P00036;Vincent;Inès;15bis r. des Martyrs, 75009 PARIS;3
+P00723;;Anaïs;38, ru Lecourbe 75015 Paris;7
+P00692;Roux;Anaïs;60 boulevard de Belleville - 75020 Paris;3
+P00340;Bernard;Sophie;22 boullevard de Belleville, 75020 paris;4
+P00526;Vincent;Anaïs;79 boulevard Saint-Germain, 75006 Paris;1
+P00030;Bernard;Jean;rse Mouffetard 59, 75005 paris;4
+P00329;Thomas;Mehdi;48 rue Saint-DDominique - 75007 PARIS;8
+P00637;durand;Léa;77 rue des Martyrs, 75009 PARIS;4
+P00272;Dubois;Mehdi;rue de Chareton 10, 75012 paris;6
+P00383;Vincent;Fatima;53, rue marcadet 75018 PARIS;3
+P00641;Durand;Claire;44, avenue des Champs-Éllysées 75008 paris;5
+P00414;Lefebvre;Marie;25 RUE MARCADET, 75018 PARIS;2
+P00314;Lefebvre;Sarah;58 rue Saint-Dominique, 75007 PARIS;6
+P00209;Laurent;Nicolas;;3
+P00510;Morel;Louis;69 bd Voltaire, 75011 paris;5
+P00031;Thomas;Antoine;3, rue des martyrs 75009 PARIS;3
+P00779;Moreau;Louis;6 RUE DE RIVOLI - 75001 paris;3
+P00113;Vincent;Mehdi;rue des  Martyrs 8, 75009 paris;4
+P00374;Roux;Inès;35, boulevard de Belleville 75020 paris;1
+P00807;MOREAU;karim;32, r. Saint-Dominique 75007 Paris;4
+P00685;Vincent;Hugo;28, avenue de Clichy 75017 paris;2
+P00156;Mercier;Pierre;3 rue Saint-Dominique 75007;4
+P00727;Vincent;Anaïs;48 rue Saint-Dominique, 75007 Paris;4
+P00179;Bertrand;Mehdi;79 boulevard Saint-Germain, 75006 paris; 4 
+P00177;Durand;Thomas;68, avenue d'Italie 75013 paris;5
+P00430;Dubois;Antoine;29, rue de la paix 75002 Paris;4
+P00162;;Hugo;rue Lecourbe 21, 75015 Paris;4
+P00425;Laurent;Marie;40, boulevard de Ménilmontant 75020 paris;6
+P00633;Bernard;Sophie;40   rue  des  Martyrs  75009;2
+P00381;Fournier;Anaïs;79 avenue de Clichy - 75017 PARIS;7
+P00301;MARTIN;Pierre;12 rue  de Vaugirard - 75015 PARIS;5
+P00677;Bernard;Pierre;61 rue Marcaet, 75018 PARIS;2
+P00777;Mercier;Camille;rue de Rivoli 71, 75001 Paris;4
+P00611;Dubois;Sophie;41 av. de Clichy, Paris;
+P00063;Fournier;Claire;28B AVENUE DE CLICHY, Paris;3
+P00040;Martin;Emma;40 rue des Martyrs, Paris;5
+P00482;Petit;Karim;31 rue deCharenton, 75012 Paris;4
+P00712;Moreau;Karim;44 avenue des Champs-Élysées, 75008 Paris;4
+P00144;Thomas;Fatima;74 rue Marccadet - 75018 Paris;2
+P00160;Martin;Yanis;16 rue Saint-Dominique - 75007 Paris;7
+P00532;Robert;;9 rue Saint-Dominique - 75007 paris;3
+P00132;Bernard;Hugo;9B, rue saint-dominique 75007 Paris;7
+P00010;Bertrand;Chloé;47 rue de Rivoli, 75001 Paris;6
+P00579;Durand;Jean;59, BOULEVARD SAINT-GERMAIN 75006 Paris;3
+P00182;Girard;Sophie;41 RUE OBERKAMPF, 75011 Paris;5
+P00255;Petit;Sarah;26 boulevard de Méinlmontant, PARIS;4
+P00145;Robert;Thomas;11 rue de RRivoli 75001;4
+P00047;Mercier;Fatima;19 bis   avenue  de  Clichy , Paris;7
+P00332;Durand;Sophie;rue de charenton 31, 75012 paris;4
+P00663;richard;Yanis;70, avenue d'Italie 75013 Paris;3
+P00282;Richard;Thomas;65, rue de la Paix 75002 Paris;4
+P00798;Mercier;Thomas;9 av. du Maine 75014;3
+P00483;GIRARD;Hugo;4 rue de la paix, 75002 Paris;6
+P00400;Mercier;Claire;8, avenue du Maine 75014 Paris;4
+P00660;Robert;Anaïs;41 rue Oberampf - 75011 PARIS;5
+P00667;Morel;Paul;57, rue Saiint-Dominique 75007 PARIS;5
+P00087;Girard;Yanis;11 rue Muffetard, 75005 paris;3
+P00719;David;Paul;17   rue  de  Belleville , 75019 paris;3
+P00235;leroy;Fatima;57, r. Saint-Dominique 75007 Paris;5
+P00308;Simon;Pierre;36, rue Mouffetard 75005 Paris;7
+P00668;PETIT;Marie;15 rue ecourbe - 75015 Paris;6
+P00445;Thomas;Sophie;2, boulevard Voltaire 75011 Paris;5
+P00067;André;Chloé;21 avenue d'Italie, 75013 PARIS;6
+P00318;Vincent;Jean;r. de la Paix 36, 75002 Paris;5
+P00370;Thomas;Lucas;30 avenue du Maine - 75014 Paris;4
+P00196;DAVID;Sarah;11 r. de Rivoli, 75001 Paris;5
+P00103;robert;Jean;rue Marcadet 72, 75018 PARIS;
+P00410;Mercier;Emma;50, rue d eVaugirard 75015 Paris;7
+P00431;Michel;Hugo;16 rue Saint-Dominique, paris;7
+P00819;DAVID;fatima;74, rue de rivoli 75001 Paris;3
+P00008;Girard;Léa;10 RUE DE CHARENTON 75012;6
+P00017;Petit;Paul;23ter, RUE LECOURBE 75015 PARIS;4
+P00468;Fournier;Emma;8 av. du Maine - 75014 paris;4
+P00115;Richard;Julie;21, boulevard de Belleville 75020 PARIS;5
+P00521;Moreau;Claire;14   avenue  d'Italie , Paris;3
+P00262;Vincent;Lucas;79 avenue du Maine, 75014 PARIS;4
+P00490;André;Anaïs;11 rue Mouffetard, 75005 Paris;6
+P00369;Petit;Pierre;;7
+P00520;bernard;Anaïs;58   rue  Saint-Dominique , 75007 paris;4
+P00093;Bertrand;Jean;48 avenue d'Italie - 75013 Paris;8
+P00216;Garcia;;31 rue des Martyrs 75009;5
+P00196;DAVID;Sarah;11 r. de Rivoli, 75001 Paris;5
+P00426;Thomas;Sophie;59, bd Saint-Germain 75006 Paris;6
+P00325;Simon;Sophie;21 boulevard de Belleville, 75020 Paris;8
+P00768;Petit;Sophie;21 rue de Vaugirard, 75015 PARIS;5
+P00367;Richard;Léa;69 boulevard de Bellleville, 75020 Paris;8
+P00620;;Karim;26ter,   avenue  d'Italie  75013 paris;6
+P00759;Durand;Camille;34, boulevard de Ménilmontant 75020 Paris;2
+P00501;Petit;Yanis;20 avenue des Champs-Élysées, 75008 Paris;2
+P00124;michel;Louis;28 boulevrd de Ménilmontant, 75020 PARIS;5
+P00215;Richard;Mehdi;32 rue du faubourg saint-antoine 75012;4
+P00775;Dubois;Chloé;29 av. du Maine, Paris;7
+P00167;Mercier;Lucas;61 rue de belleville, 75019 PARIS;3
+P00125;GIRARD;Yanis;69bis, RUE DE BELLEVILLE 75019 paris;5
+P00529;Robert;Louis;32 boulevard de belleville, paris;3
+P00742;David;Léa;59,   rue  Mouffetard  75005 Paris;5
+P00593;Vincent;;35B boulevard de Belleville, 75020 Paris;2
+P00519;André;Julie;36 ruede Charenton 75012;4
+P00180;Petit;Sarah;13,   rue  Mouffetard  75005 Paris;5
+P00096;MOREAU;Louis;77 RUE DE RIVOLI 75001;4
+P00128;David;Emma;40 r. des Martyrs - 75009 PARIS;2
+P00605;Michel;Antoine;15 boulevard voltaire 75011;7
+P00796;Garcia;Emma;20 avenue des Champs-Élysées, 75008 paris;3
+P00211;Vincent;Jean;rue Marcadet 13, 75018 Paris;5
+P00204;Richard;Léa;29 avenue du Maine - 75014 Paris;5
+P00409;Dubois;Hugo;41bis, avenue de Clichy 75017 Paris;4
+P00450;David;Nicolas;30 rue de la PPaix, 75002 Paris;5
+P00458;Girard;Inès;28 avenue de Clichy, paris;
+P00051;BERTRAND;Marie;;6
+P00390;ROBERT;Léa;16 boulevard Saint-Germain - 75006 paris;5
+P00757;Michel;Marie;43 rue de Charenton 75012;99
+P00758;;Nicolas;15 rue de Vaugirard, 75015 Paris;3
+P00762;Laurent;Paul;avenue de Clichy 19, 75017 Paris;5
+P00455;Girard;Louis;15 rue de Vugirard, 75015 paris;4
+P00805;VINCENT;mehdi;71 rue de Rivoli, Paris;3
+P00385;Leroy;Sarah;67 rue Saint-Dominique 75007;5
+P00127;Roux;Chloé;20 avenue des Champs-Élysées, 75008 paris;8
+P00451;Moreau;Pierre;1, rue des Martyrs 75009 Paris;4
+P00141;Fournier;Hugo;rue Saint-Dominique 29, 75007 Paris;5
+P00028;Thomas;Sarah;60ter boulevard de Belleville, 75020 Paris;
+P00816;THOMAS;anais;rue Oberkampf 30, 75011 Paris;2
+P00791;Lefebvre;Camille;70 boulevard de Ménilmontant, 75020 PARIS;7
+P00223;GARCIA;Léa;9 rue Saint-Dominique - 75007 paris;6
+P00239;Dubois;Mehdi;;3
+P00278;André;Thomas;71, r. de Rivoli 75001 PARIS;5
+P00435;Laurent;Emma;71B rue de rivoli, PARIS;4
+P00168;Garcia;Lucas;28 boulevardd de Ménilmontant, 75020 paris;3
+P00311;Thomas;Inès;21, rue Lecourbe 75015 Paris;5
+P00207;MOREL;Fatima;9 rue saint-dominique, PARIS;4
+P00214;Girard;Sarah;40 boulevard de Ménilmontant, 75020 Paris;
+P00674;Robert;Nicolas;2 boulevard Voltaire, 75011 Paris;6
+P00236;Durand;Jean;34 rue du Faubourg Saint-Antoine - 75012 Paris;7
+P00323;Bernard;Anaïs;79 avenue duM aine, 75014 Paris;3
+P00336;Vincent;Jean;8 rue Oberkampf 75011; 4 
+P00071;Mercier;Louis;47, RUE DU FAUBOURG SAINT-ANTOINE 75012 Paris;5
+P00357;Leroy;Fatima;79 AVENUE DE CLICHY, 75017 Paris;8
+P00554;Bernard;Léa;34 avenue de Cichy 75017;1
+P00131;Thomas;Paul;BOULEVARD SAINT-GERMAIN 16, 75006 Paris;6
+P00799;Michel;Hugo;5 rue Oberkampf, 75011 Paris;6
+P00041;BERNARD;;rue de Rivoli 77, 75001 Paris;4
+P00617;Martin;Anaïs;29 rue de la Paix, Paris;6
+P00547;Lefebvre;Paul;68 bis BOULEVARD VOLTAIRE - 75011 PARIS;6
+P00027;Roux;Louis;56 r. Lecourbe, 75015 paris;4
+P00104;Michel;Fatima;30, rue de lla Paix 75002 PARIS;7
+P00186;Fournier;Nicolas;69 boulevard de belleville, 75020 PARIS;3
+P00316;richard;Karim;55 rue de Vaugirard, 75015 paris;2
+P00212;Durand;Emma;RUE DU FAUBOURG SAINT-ANTOINE 32, 75012 paris;2
+P00152;Fournier;Claire;1 avenue du Maine - 75014 paris;6
+P00792;Laurent;Lucas;2, bouleavrd Voltaire 75011 paris;4
+P00194;Laurent;Paul;17 rue de Charenton, 75012 Paris;5
+P00157;Richard;Sophie;10 avenue ud Maine - 75014 Paris;4
+P00591;Morel;Yanis;21, rue Moufftard 75005 paris;4
+P00733;Petit;Karim;rue Mouffetard 48, 75005 Paris;4
+P00364;THOMAS;Marie;12, avenue des Champs-Élysées 75008 PARIS;6
+P00589;Fournier;Camille;32 r. Saint-Dominique, 75007 Paris;
+P00818;LAURENT;sarah;51 bis avenue de Clichy 75017;4
+P00789;David;Jean;avenue de Clichy 18, 75017 PARIS;4
+P00206;Dubois;Pierre;67 rue Saint-Dominique, 75007 Paris;4
+P00682;Roux;Marie;26, rue de ba Paix 75002 Paris;99
+P00670;Thomas;Sophie;38bis RUE LECOURBE, 75015 paris;5
+P00469;Durand;Fatima;30, rue de la Paix 75002 PARIS;6
+P00546;Simon;Hugo;41 avenue de Clichy 75017;3

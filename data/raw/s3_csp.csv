@@ -1,0 +1,10 @@
+ID_CSP;Desc;Salaire_Moyen;Salaire_Min;Salaire_Max
+1;Agriculteurs exploitants;1900;1100;3200
+2;ARTISANS, COMMERÇANTS, CHEFS D'ENTREPRISE;2600;1300;6000
+3;Cadres et professions intellectuelles supérieures;4200;2500;9000
+4;Professions intermédiaires;2500;1700;3800
+5;Employés;1850;2600;1250
+6;Ouvriers;1900;1250;2700
+7;Retraités;;900;3500
+8;Autres personnes sans activité professionnelle;900;0;1500
+3;Cadres et professions intellectuelles supérieures;4200;2500;9000
