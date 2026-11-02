@@ -1,17 +1,18 @@
 services:
-  airflow-webserver:
-    image: apache/airflow:latest   # TODO: VERIFY - pin a version (e.g. apache/airflow:3.x.y)
-    user: "${AIRFLOW_UID:-1000}:0" # must match the owner of ./auth, ./dags, ./seeds, ./data (check: id -u)
-    command: standalone
-    ports:
-      - "8080:8080"
-    environment:
-      - HOME=/home/airflow
-      - AIRFLOW__CORE__LOAD_EXAMPLES=False
-      - AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS=admin:admin
-      - AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_PASSWORDS_FILE=/opt/airflow/auth/passwords.json
-    volumes:
-      - ./auth:/opt/airflow/auth:Z
-      - ./dags:/opt/airflow/dags:Z
-      - ./seeds:/opt/airflow/seeds:Z
-      - ./data:/opt/airflow/data:Z
+    airflow-webserver:
+        image: apache/airflow:latest # TODO: VERIFY - pin a version (e.g. apache/airflow:3.x.y)
+        user: "${AIRFLOW_UID:-1000}:0" # must match the owner of ./auth, ./dags, ./seeds, ./data (check: id -u)
+        command: standalone
+        ports:
+            - "8080:8080"
+        environment:
+            - HOME=/home/airflow
+            - AIRFLOW__CORE__LOAD_EXAMPLES=False
+            - AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS=admin:admin
+            - AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_PASSWORDS_FILE=/opt/airflow/auth/passwords.json
+            - _PIP_ADDITIONAL_REQUIREMENTS=duckdb
+        volumes:
+            - ./auth:/opt/airflow/auth:Z
+            - ./dags:/opt/airflow/dags:Z
+            - ./seeds:/opt/airflow/seeds:Z
+            - ./data:/opt/airflow/data:Z
