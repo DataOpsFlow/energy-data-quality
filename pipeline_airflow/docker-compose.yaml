@@ -1,0 +1,25 @@
+# Airflow autonome (scheduler + webserver + SQLite) pour la démonstration du projet.
+# Lancement : docker compose up -d   puis http://localhost:8080
+# Identifiants : utilisateur "admin", mot de passe affiché par
+#   docker compose exec airflow cat /opt/airflow/standalone_admin_password.txt
+services:
+  airflow:
+    image: apache/airflow:2.10.5-python3.12
+    command: standalone
+    ports:
+      - "8080:8080"
+    environment:
+      TZ: Europe/Paris
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_ARE_PAUSED_AT_CREATION: "false"
+      _PIP_ADDITIONAL_REQUIREMENTS: "odfpy==1.4.1"
+      PYTHONPATH: /opt/airflow/include
+      DQ_INPUT_FILE: /opt/airflow/projet/INPUT/Donnees.ods
+      DQ_OUTPUT_DIR: /opt/airflow/projet/OUPUT
+      DQ_STAGING_DIR: /opt/airflow/data/staging
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./include:/opt/airflow/include
+      - ./data:/opt/airflow/data
+      - ../INPUT:/opt/airflow/projet/INPUT:ro
+      - ../OUPUT:/opt/airflow/projet/OUPUT
