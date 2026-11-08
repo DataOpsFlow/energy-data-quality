@@ -302,14 +302,14 @@ def dag_evaluation_unicite():
         if not os.path.exists(PATH_EXCEL):
             wb = openpyxl.Workbook()
             ws = wb.active
-            ws.title = "Historique_Sources"
+            ws.title = "Historique_Unicite"
             ws.append(headers)
         else:
             wb = openpyxl.load_workbook(PATH_EXCEL)
-            if "Historique_Sources" in wb.sheetnames:
-                ws = wb["Historique_Sources"]
+            if "Historique_Unicite" in wb.sheetnames:
+                ws = wb["Historique_Unicite"]
             else:
-                ws = wb.create_sheet("Historique_Sources")
+                ws = wb.create_sheet("Historique_Unicite")
                 ws.append(headers)
 
         date_now = datetime.now().strftime('%Y-%m-%d %H:%M:%S')
