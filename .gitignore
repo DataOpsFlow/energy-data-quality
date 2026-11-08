@@ -4,7 +4,6 @@ __pycache__/
 logs/
 .env
 .venv/
-data/output/*
 data/rejected/*
 !data/output/.gitkeep
 !data/rejected/.gitkeep
