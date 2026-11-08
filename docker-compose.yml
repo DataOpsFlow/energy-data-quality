@@ -10,7 +10,7 @@ services:
             - AIRFLOW__CORE__LOAD_EXAMPLES=False
             - AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_USERS=admin:admin
             - AIRFLOW__CORE__SIMPLE_AUTH_MANAGER_PASSWORDS_FILE=/opt/airflow/auth/passwords.json
-            - _PIP_ADDITIONAL_REQUIREMENTS=duckdb
+            - _PIP_ADDITIONAL_REQUIREMENTS=duckdb odfpy openpyxl
         volumes:
             - ./auth:/opt/airflow/auth:Z
             - ./dags:/opt/airflow/dags:Z
