@@ -3,7 +3,7 @@ import uuid
 from datetime import datetime
 
 import duckdb
-from lib.audit import read_run_statuts, write_eval_log
+from lib.audit import read_coherence_run_statuts, write_coherence_eval_log
 from lib.log import get_logger, step
 from lib.make_loader import STAGING_DIR, make_loader
 
@@ -201,10 +201,10 @@ def make_eval_task(rule: dict):
 
         except Exception as e:
             log.error("Evaluation '%s' crashed: %s", rule["metrique"], e)
-            write_eval_log(run_id, tid, record, "ERREUR", str(e))
+            write_coherence_eval_log(run_id, tid, record, "ERREUR", str(e))
             raise
 
-        write_eval_log(run_id, tid, record, statut, message)
+        write_coherence_eval_log(run_id, tid, record, statut, message)
 
         if statut != "OK":
             log.error("Evaluation '%s' marked FAILED (%s)",
@@ -230,7 +230,7 @@ def dag_evaluation_coherence():
         log.info(
             "=== Final audit check | run_id=%s | %d rules expected ===", run_id, len(RULES))
 
-        statuts = read_run_statuts(run_id)
+        statuts = read_coherence_run_statuts(run_id)
 
         log.info("--- Summary ---")
         for metrique, statut in sorted(statuts.items()):
