@@ -1,0 +1,13 @@
+ID_Personne,Nom,Prénom,Adresse,CSP,coherence_run_id,coherence_timestamp,consommation_match_status,consommation_reference_id,inhabitants_at_address,allocation_coefficient,csp_match_status,csp_reference_id
+GauAic,Gauthier,Aicha,"Evry-Courcouronnes, 91000, 19 Boulevard Aguado",4,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,231901,2,0.5,MATCH_UNIQUE,4
+MouSéb,Moulin,Sébastien,,6,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,ADRESSE_MANQUANTE,,,,MATCH_UNIQUE,6
+BerSop,Bernard,Sophie,"Evry-Courcouronnes, 91000, 312 Allée Pablo Neruda",3,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,231229,1,1,MATCH_UNIQUE,3
+ChePie,Chevalier,Pierre,"Evry-Courcouronnes, 91000, 215 rue Pierre et Marie Curie",3,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,235953,1,1,MATCH_UNIQUE,3
+DupJul,Dupont,Julien,"Evry-Courcouronnes, 91000, 19 Boulevard Aguado",5,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,231901,2,0.5,MATCH_UNIQUE,5
+LefAmé,Lefèvre,Amélie,"Evry-Courcouronnes, 91000, 4 rue Voltaire ",4,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,236003,1,1,MATCH_UNIQUE,4
+LemMar,Lemoine ,Marion,,5,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,ADRESSE_MANQUANTE,,,,MATCH_UNIQUE,5
+RoyAhm,Roy,Ahmed,"Evry-Courcouronnes, 91000, 2bis rue Voltaire",3,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,SANS_CORRESPONDANCE,,,,MATCH_UNIQUE,3
+DubKar,Dubois,Karim,"Evry-Courcouronnes, 91000, 8 rue Voltaire ",2,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,236005,1,1,MATCH_UNIQUE,2
+MarCla,Martin,Claire,,3,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,ADRESSE_MANQUANTE,,,,MATCH_UNIQUE,3
+MorTho,Moreau,Thomas,"Evry-Courcouronnes, 91000, 409 Square Jacques Prevert ",6,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,236487,1,1,MATCH_UNIQUE,6
+NoëChl,Noël,Chloé,,6,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,ADRESSE_MANQUANTE,,,,MATCH_UNIQUE,6

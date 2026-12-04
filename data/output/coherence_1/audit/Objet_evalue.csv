@@ -1,0 +1,13 @@
+ID,Source,Attribut,ID_Evaluation,Réf
+e0ec84cb-7e03-5143-9205-4e6554567fde,consommation_paris,Nom_Rue,4b0b2908-22b1-56af-9997-50dfc2fe931a,False
+78e365a0-5b0d-5d38-82fe-0fff6eaa8f7c,iris,ID_Rue,4b0b2908-22b1-56af-9997-50dfc2fe931a,True
+b13afc59-cbd2-53b0-ab89-7038571fe116,consommation_evry,Nom_Rue,3dc5d36e-f3e9-566b-9c65-f80715f189de,False
+d8025955-19c7-5586-9a34-2e98d9c05bfe,iris,ID_Rue,3dc5d36e-f3e9-566b-9c65-f80715f189de,True
+890d3311-c97b-5b44-971a-fe534d6c9edd,population_paris,Adresse,5e381b56-fdb6-56e2-ba29-97263a14e778,False
+1f3e2f5e-7a7c-5f2a-b3a7-736b7ae70cb1,consommation_paris,ID_Adr,5e381b56-fdb6-56e2-ba29-97263a14e778,True
+50231cc6-53b3-5ad0-938e-6f5be777d828,population_evry,Adresse,b54802d0-3add-5468-a61e-a33993f7414c,False
+151f9216-4513-5056-8d2f-d89a0a6667d9,consommation_evry,ID_Adr,b54802d0-3add-5468-a61e-a33993f7414c,True
+cf9a99ea-38ba-5ffb-beda-aac4bab47a0c,population_paris,CSP,1234f00f-4cc9-5487-a7e7-d4087505ce6e,False
+0d947577-22d7-592e-9538-0c52c799371e,csp,ID_CSP,1234f00f-4cc9-5487-a7e7-d4087505ce6e,True
+ceb0c788-1936-5801-b116-5f5acb100077,population_evry,CSP,21203c1d-53bf-5205-affe-19aa54069168,False
+f2397c1f-753f-5b3a-a636-b009a6c81a73,csp,ID_CSP,21203c1d-53bf-5205-affe-19aa54069168,True

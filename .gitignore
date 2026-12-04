@@ -4,6 +4,5 @@ __pycache__/
 logs/
 .env
 .venv/
-data/rejected/*
-!data/output/.gitkeep
-!data/rejected/.gitkeep
+data/output/coherence/*
+data/staging/dq_coherence_inter_sources/*

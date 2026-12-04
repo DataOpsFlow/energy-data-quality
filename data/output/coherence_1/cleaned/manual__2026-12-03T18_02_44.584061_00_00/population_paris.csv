@@ -1,0 +1,13 @@
+ID_Personne,Nom,Prénom,Adresse,CSP,coherence_run_id,coherence_timestamp,consommation_match_status,consommation_reference_id,inhabitants_at_address,allocation_coefficient,csp_match_status,csp_reference_id
+1,Martin,Claire,"Paris,20 rue Arthur Groussier",Cadre,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,20AG,2,0.5,MATCH_UNIQUE,3
+2,Dupont,Julien,"Paris, 17 rue Belhomme",Employé,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,17B,1,1,MATCH_UNIQUE,5
+3,Lefèvre,Amélie,"Paris, 91 rue Broca",Professions intermédiaires,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,91Br,1,1,MATCH_UNIQUE,4
+4,Moreau,Thomas,"Paris, 20 rue Arthur Groussier",Ouvrier,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,20AG,2,0.5,MATCH_UNIQUE,6
+5,Bernard,Sophie,"Paris, 76 rue Blanche",cadres et professions intellectuelles supérieures,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,76Bl,2,0.5,MATCH_UNIQUE,3
+6,Dubois,Karim,"Paris, 18 rue Arthur Groussier ",Commerçant / Artisan,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,18AG,1,1,MATCH_UNIQUE,2
+7,Petit,Lucas,"Paris, 8 rue Belhomme",Etudiant,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,8Bh,1,1,CSP_HORS_REFERENTIEL,
+8,Roux,Nathalie,"Paris, 10 rue Belgrand ",Professions intermédiaires,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,10B,1,1,MATCH_UNIQUE,4
+9,Faure,Antoine,"Paris, 76 rue Blanche ",Cadre,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,76Bl,2,0.5,MATCH_UNIQUE,3
+10,Garnier,Léa,"Paris, 79 rue Broca ",Employé,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,79Br,1,1,MATCH_UNIQUE,5
+11,Perrin,Isabelle,"Paris, 92 rue Broca",Retraitée,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,92Br,1,1,CSP_HORS_REFERENTIEL,
+12,Mercier,Romain,"Paris, 25 rue Broca",Agriculteur,manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,MATCH_UNIQUE,25Br,1,1,MATCH_UNIQUE,1

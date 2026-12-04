@@ -1,0 +1,7 @@
+ID,facteur,datetime,metrique,resultat,total_conformes,total_lignes
+4b0b2908-22b1-56af-9997-50dfc2fe931a,Cohérence,2026-12-03T18:02:43+00:00,"Taux_coherence (consommation_iris, Paris)",100.0000,13,13
+3dc5d36e-f3e9-566b-9c65-f80715f189de,Cohérence,2026-12-03T18:02:43+00:00,"Taux_coherence (consommation_iris, Evry-Courcouronnes)",66.6667,8,12
+5e381b56-fdb6-56e2-ba29-97263a14e778,Cohérence,2026-12-03T18:02:43+00:00,"Taux_coherence (population_consommation, Paris)",100.0000,12,12
+b54802d0-3add-5468-a61e-a33993f7414c,Cohérence,2026-12-03T18:02:43+00:00,"Taux_coherence (population_consommation, Evry-Courcouronnes)",58.3333,7,12
+1234f00f-4cc9-5487-a7e7-d4087505ce6e,Cohérence,2026-12-03T18:02:43+00:00,"Taux_coherence (population_csp, Paris)",83.3333,10,12
+21203c1d-53bf-5205-affe-19aa54069168,Cohérence,2026-12-03T18:02:43+00:00,"Taux_coherence (population_csp, Evry-Courcouronnes)",100.0000,12,12

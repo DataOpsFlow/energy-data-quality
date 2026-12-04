@@ -1,0 +1,7 @@
+run_id,timestamp,relationship,city,records_controlled,valid_correspondences,unmatched_records,ambiguous_records,missing_required_values,outside_reference_records,coherence_rate,threshold,evaluation_status
+manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,consommation_iris,Paris,13,13,0,0,0,0,100.0,90.0,OK
+manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,consommation_iris,Evry-Courcouronnes,12,8,4,0,0,0,66.6667,90.0,WARN
+manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,population_consommation,Paris,12,12,0,0,0,0,100.0,90.0,OK
+manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,population_consommation,Evry-Courcouronnes,12,7,1,0,4,0,58.3333,90.0,WARN
+manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,population_csp,Paris,12,10,0,0,0,2,83.3333,90.0,WARN
+manual__2026-12-03T18:02:44.584061+00:00,2026-12-03T18:02:43+00:00,population_csp,Evry-Courcouronnes,12,12,0,0,0,0,100.0,90.0,OK
